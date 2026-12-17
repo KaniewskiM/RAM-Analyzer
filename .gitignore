@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Środowiska wirtualne
+.venv/
+venv/
+ENV/
+
+# Dane aplikacji (mogą zawierać informacje o procesach i użytkownikach)
+ram_history.db
+ram_history.db-*
+logs/
+
+# Eksporty i pliki tymczasowe
+*.csv
+*.tmp
+*.bak
