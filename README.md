@@ -53,20 +53,6 @@ logs/             lokalne logi (tworzone podczas pracy)
 ram_history.db    lokalna historia (tworzona podczas pracy)
 ```
 
-## Publikacja na GitHubie
+## Prawa autorskie
 
-Utwórz puste repozytorium na GitHubie, a następnie w katalogu projektu wykonaj polecenia (wstaw adres swojego repozytorium):
-
-```powershell
-git init -b main
-git add README.md .gitignore requirements.txt ram_analyzer.py
-git commit -m "Initial commit"
-git remote add origin https://github.com/TWOJ_LOGIN/TWOJE_REPO.git
-git push -u origin main
-```
-
-Jeśli Git poprosi o nazwę i e-mail autora, skonfiguruj je poleceniami `git config --global user.name "Twoje imię"` i `git config --global user.email "twoj@email"`.
-
-## Licencja
-
-Projekt nie ma jeszcze wybranej licencji. Przed publikacją wybierz licencję, jeśli chcesz określić warunki używania, modyfikowania i dalszego rozpowszechniania kodu.
+© 2026 KaniewskiM. Wszelkie prawa zastrzeżone. Projekt nie jest objęty licencją otwartą. Repozytorium nie udziela licencji na wykorzystanie kodu poza uprawnieniami wynikającymi z przepisów prawa i regulaminu GitHuba. Ponieważ repozytorium jest publiczne, GitHub pozwala innym użytkownikom przeglądać je i forkować na platformie.
